@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1300px;
+  margin: 0 auto;
+}
+header {
+  padding: 32px;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+ol {
+  display: flex;
+  align-items: center;
+  gap: 72px;
+}
+.Sign-in {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+ol li {
+  font-family: Lato;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.Sign-in a {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+.Sign-in button {
+  padding: 13px 50px;
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 25px;
+  letter-spacing: 0px;
+  text-align: center;
+  background-color: #01996d;
+  border: none;
+  color: white;
+  border-radius: 5px;
+}

@@ -1,0 +1,232 @@
+* {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.bg-image {
+  background-image: url("./public/images/BG.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: 0;
+  width: 100%;
+  height: 100vh;
+}
+.aware {
+  padding: 175px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-left: -185px;
+
+  gap: 35px;
+  h1 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 65px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #01996d;
+    width: 440px;
+  }
+  p {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: #484848;
+    width: 420px;
+  }
+  button {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    text-align: center;
+
+    padding: 20px 50px;
+    color: white;
+    background-color: #01996d;
+    border: 1px solid #01996d;
+    border-radius: 5px;
+  }
+}
+
+.works {
+  font-family: Lato;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 157%;
+  letter-spacing: 0%;
+  color: #424242;
+  margin-top: 170px;
+}
+.steps {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 136px;
+  h1 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: #01996d;
+    width: 784px;
+  }
+  p {
+    font-family: Lato;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    width: 671px;
+  }
+}
+.Answer {
+  h1 {
+    font-family: Georgia;
+    font-weight: 400;
+    font-size: 150px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #01996d33;
+  }
+  h2 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    text-align: center;
+    position: relative;
+    top: -100px;
+    left: 90px;
+  }
+  p {
+    font-family: Lato;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #424242;
+    width: 382px;
+    padding: 10px 0px 60px 0px;
+  }
+}
+.Personalize {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+.Answer:nth-child(2) {
+  margin-top: 205px;
+}
+.about {
+  background-color: #245852;
+  padding: 150px;
+  margin-top: 1200px;
+}
+.awares {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 35px;
+  h1 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: white;
+    width: 580px;
+  }
+  p {
+    font-family: Lato;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: white;
+  }
+  button {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: 0px;
+
+    color: white;
+    padding: 20px 50px;
+    background-color: #01996d;
+    border-radius: 5px;
+    border: 1px solid #01996d;
+  }
+}
+.about-div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.product-div {
+  display: flex;
+  gap: 90px;
+  margin-top: 120px;
+}
+.product {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  h1 {
+    font-family: Lato;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: #424242;
+  }
+  h2 {
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: #01996d;
+    padding-bottom: 20px;
+  }
+  p {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 157%;
+    letter-spacing: 0%;
+    color: #484848;
+
+  }
+  button {
+    padding: 20px 50px;
+    margin-top: 40px;
+    color: white;
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 25px;
+    letter-spacing: 0px;
+    background-color: #01996D;
+    border: 1px solid #01996D
+  }
+}
